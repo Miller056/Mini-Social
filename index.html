@@ -1,0 +1,554 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>InnoSpark Company - Creative Design & Software Engineering</title>
+  <meta name="description"
+    content="InnoSpark Company engineers premium custom software and creative digital designs at highly affordable prices, operating 100% remotely from Rwanda.">
+  <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+  <!-- Custom Mouse Follower Cursor -->
+  <div class="custom-cursor" id="customCursor"></div>
+
+  <!-- Header Section -->
+  <header id="siteHeader">
+    <div class="nav-container">
+      <a href="#" class="logo" id="homeLogo" style="display: flex; align-items: center; gap: 0.8rem;">
+        <img src="logo.png" alt="InnoSpark Logo"
+          style="width: 40px; height: 40px; border-radius: 8px; border: 1px solid var(--accent-sky); object-fit: cover;">
+        <span>InnoSpark</span>
+      </a>
+
+      <!-- Burger Menu for Mobile -->
+      <button class="burger-menu" id="burgerToggle" aria-label="Toggle Navigation">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+
+      <!-- Main Navigation Menu -->
+      <ul class="nav-menu" id="navMenu">
+        <li class="nav-item">
+          <a href="#" class="nav-link tab-trigger" data-target="home-tab">Home</a>
+        </li>
+        <li class="nav-item">
+          <a href="#" class="nav-link tab-trigger" data-target="services-tab">
+            Services
+            <svg viewBox="0 0 12 12" width="10" height="10" fill="none" stroke="currentColor" stroke-width="1.5">
+              <path d="M1.5 4L6 8L10.5 4" />
+            </svg>
+          </a>
+          <ul class="dropdown-menu">
+            <li>
+              <a href="#" class="dropdown-link filter-trigger" data-filter="software-dev">
+                <svg viewBox="0 0 24 24">
+                  <path d="M16 18l6-6-6-6M8 6l-6 6 6 6M12 4l-4 16" stroke="currentColor" stroke-width="2" fill="none" />
+                </svg>
+                Software Development
+              </a>
+            </li>
+            <li>
+              <a href="#" class="dropdown-link filter-trigger" data-filter="creative-design">
+                <svg viewBox="0 0 24 24">
+                  <path
+                    d="M12 22C17.5228 22 22 17.5228 22 12C22 6.47715 17.5228 2 12 2C6.47715 2 2 6.47715 2 12C2 17.5228 6.47715 22 12 22Z"
+                    stroke="currentColor" stroke-width="2" fill="none" />
+                  <path d="M12 6v12M6 12h12" stroke="currentColor" stroke-width="2" />
+                </svg>
+                Creative Designing
+              </a>
+            </li>
+            <li>
+              <a href="#" class="dropdown-link filter-trigger" data-filter="remote-operations">
+                <svg viewBox="0 0 24 24">
+                  <rect x="2" y="3" width="20" height="14" rx="2" stroke="currentColor" stroke-width="2" fill="none" />
+                  <path d="M8 21h8M12 17v4" stroke="currentColor" stroke-width="2" />
+                </svg>
+                Remote Operations
+              </a>
+            </li>
+          </ul>
+        </li>
+        <li class="nav-item">
+          <a href="#" class="nav-link tab-trigger" data-target="portfolio-tab">Portfolio</a>
+        </li>
+        <li class="nav-item">
+          <a href="#" class="nav-link tab-trigger" data-target="remote-tab">Remote Model</a>
+        </li>
+      </ul>
+
+      <!-- Navigation CTAs -->
+      <div class="nav-cta">
+        <a href="https://wa.me/250728042195?text=Hello%20InnoSpark%20Company%2C%20I%20would%20like%20to%20inquire%20about%20your%20design%20and%20development%20services."
+          target="_blank" class="btn-outline" style="display: inline-flex; align-items: center; gap: 0.5rem;">
+          <svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor">
+            <path
+              d="M12.012 2c-5.506 0-9.988 4.482-9.988 9.988 0 1.761.459 3.477 1.332 4.989L2 22l5.166-1.354c1.458.796 3.102 1.214 4.846 1.214 5.506 0 9.988-4.482 9.988-9.988C22 6.482 17.518 2 12.012 2zm4.72 13.14c-.2.56-1.16 1.08-1.6 1.12-.4.04-.92.2-2.68-.52-2.28-.92-3.76-3.24-3.88-3.4-.12-.16-.96-1.28-.96-2.44 0-1.16.6-1.72.84-1.96.2-.2.52-.32.84-.32h.28c.2 0 .48 0 .68.48.24.56.84 2.04.92 2.2.08.16.12.36.04.56-.08.2-.2.44-.36.6-.16.16-.36.36-.52.52-.16.16-.36.32-.16.64.2.36.92 1.52 1.96 2.44 1.32 1.16 2.44 1.52 2.76 1.68.32.16.52.12.72-.08.2-.2.84-.96 1.08-1.28.2-.32.48-.28.8-.16.32.12 2 .96 2.36 1.12.36.16.6.24.68.4.08.16.08.72-.12 1.28z" />
+          </svg>
+          WhatsApp
+        </a>
+        <button class="btn-ripple" id="contactBtn">Consult Us</button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Main Content Wrapper -->
+  <main id="mainContent">
+
+    <!-- 1. HOME TAB -->
+    <div id="home-tab" class="tab-content active">
+
+      <!-- Hero Section with Canvas Background for Sky-Blue & Obsidian effects -->
+      <section class="hero">
+        <canvas class="hero-canvas-bg" id="heroCanvas"></canvas>
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+          <h1>Creative Design.<br>Software Engineering.</h1>
+          <p>We build premium web ecosystems and custom digital layouts, operating 100% remotely from Rwanda at highly
+            affordable prices.</p>
+        </div>
+      </section>
+
+      <!-- About Section -->
+      <section class="section about-section" id="about">
+        <div class="about-intro">
+          <h3>Expertise<br>Unlocks Code</h3>
+          <button class="btn-ripple tab-trigger" data-target="remote-tab">Remote Workspace</button>
+        </div>
+        <div class="about-details">
+          <div class="text-blur-reveal" id="blurRevealParagraph">
+            InnoSpark Company bridges premium visual designing with robust software engineering. Operating 100% remotely
+            from Rwanda, our elite software developers and designers deliver world-class web systems at highly
+            affordable pricing models built for global clients.
+          </div>
+        </div>
+
+        <h3 class="category-heading" style="margin-bottom: 0.5rem;">Our Core Offerings</h3>
+        <p
+          style="text-align: center; color: var(--text-muted); font-size: 1.1rem; max-width: 600px; margin: 0 auto 3rem auto;">
+          Premium services engineered to turn your digital vision into custom scalable performance.</p>
+
+        <!-- Glowing Category Cards Grid -->
+        <div class="cards-grid">
+          <!-- Card 1: Creative Design -->
+          <a href="#" class="glowing-card tab-trigger" data-target="services-tab" data-filter="creative-design">
+            <h4>Creative Design</h4>
+            <p>Stunning UI layouts, identity modeling, brand guides, and user experience assets tailored to establish
+              high market value and impress clients.</p>
+            <svg class="card-bg-graphic" viewBox="0 0 100 100">
+              <path d="M50 10 C 20 10, 10 40, 50 90 C 90 40, 80 10, 50 10 Z" fill="none" stroke="var(--accent-sky)"
+                stroke-width="2" />
+            </svg>
+          </a>
+
+          <!-- Card 2: Software Engineering -->
+          <a href="#" class="glowing-card tab-trigger" data-target="services-tab" data-filter="software-dev">
+            <h4>Software Engineering</h4>
+            <p>Premium, high-performance backends, custom responsive frontends, interactive APIs, and custom database
+              designs engineered to scale.</p>
+            <svg class="card-bg-graphic" viewBox="0 0 100 100">
+              <circle cx="50" cy="35" r="15" fill="none" stroke="var(--accent-sky)" stroke-width="2" />
+              <circle cx="35" cy="65" r="15" fill="none" stroke="var(--accent-sky)" stroke-width="2" />
+              <circle cx="65" cy="65" r="15" fill="none" stroke="var(--accent-sky)" stroke-width="2" />
+              <line x1="50" y1="50" x2="35" y2="65" stroke="var(--accent-sky)" stroke-width="2" />
+              <line x1="50" y1="50" x2="65" y2="65" stroke="var(--accent-sky)" stroke-width="2" />
+              <line x1="50" y1="50" x2="50" y2="35" stroke="var(--accent-sky)" stroke-width="2" />
+            </svg>
+          </a>
+
+          <!-- Card 3: Remote Operations -->
+          <a href="#" class="glowing-card tab-trigger" data-target="services-tab" data-filter="remote-operations">
+            <h4>Remote Workspace</h4>
+            <p>100% distributed agile workflow pipelines. High collaboration productivity channels that allow seamless
+              delivery around the globe.</p>
+            <svg class="card-bg-graphic" viewBox="0 0 100 100">
+              <rect x="25" y="25" width="50" height="50" rx="10" fill="none" stroke="var(--accent-sky)"
+                stroke-width="2" />
+              <rect x="35" y="35" width="30" height="30" rx="5" fill="none" stroke="var(--accent-sky)"
+                stroke-width="2" />
+            </svg>
+          </a>
+        </div>
+      </section>
+
+      <!-- Strategy Teaser Section -->
+      <section class="section strategy-section">
+        <div class="strategy-content">
+          <h2>Seamless Remote<br>Execution</h2>
+          <p>We work from where we are most inspired. Our distributed development model allows us to hire elite
+            engineers and designers globally, delivering around-the-clock progress while keeping overhead thin for our
+            clients.</p>
+          <button class="btn-ripple tab-trigger" data-target="remote-tab">Distributed Strategy</button>
+        </div>
+        <div class="strategy-graphic">
+          <svg class="wave-line-svg" viewBox="0 0 500 200">
+            <path d="M 0 100 Q 125 40, 250 100 T 500 100" />
+            <path d="M 0 100 Q 125 160, 250 100 T 500 100" style="stroke: var(--accent-deep-blue); opacity: 0.5;" />
+          </svg>
+        </div>
+      </section>
+
+      <!-- Talent Callout Section -->
+      <section class="section"
+        style="border-top: 1px solid var(--glass-border); padding: 5rem 4rem; display: flex; justify-content: space-between; align-items: center; background: radial-gradient(circle at left, rgba(0, 212, 255, 0.05), transparent 50%); border-radius: 24px; margin-bottom: 2rem;">
+        <div style="max-width: 700px;">
+          <h2 style="font-size: 2.5rem; margin-bottom: 1rem; color: var(--accent-sky);">If You Want Employees, Contact
+            Us</h2>
+          <p style="color: var(--text-muted); font-size: 1.1rem;">Expand your localized or international distributed
+            squad with our professional, pre-vetted remote software developers, graphic designers, and UI/UX specialists
+            from Rwanda. Secure world-class results at highly affordable rates.</p>
+        </div>
+        <div style="display: flex; gap: 1rem;">
+          <a href="https://wa.me/250728042195?text=Hello%20InnoSpark%20Company%2C%20I%20would%20like%20to%20hire%20remote%20employees%20/%20developers."
+            target="_blank" class="btn-ripple">
+            Hire Remote Talent
+          </a>
+          <button class="btn-outline" onclick="document.getElementById('contactModal').classList.add('open')">Inquire
+            Now</button>
+        </div>
+      </section>
+
+      <!-- Infinite Logo Marquee Teaser -->
+      <section class="marquee-section">
+        <h3 class="marquee-title">Core Technologies We Utilize</h3>
+        <div class="marquee-container">
+          <div class="marquee-content">
+            <div class="logo-item">PHP/XAMPP</div>
+            <div class="logo-item">JavaScript</div>
+            <div class="logo-item">Figma CSS</div>
+            <div class="logo-item">Python</div>
+            <div class="logo-item">React Engine</div>
+            <div class="logo-item">MySQL DB</div>
+            <div class="logo-item">Node.js</div>
+            <div class="logo-item">CSS Grid</div>
+            <!-- Duplicated logos for endless scrolling -->
+            <div class="logo-item">PHP/XAMPP</div>
+            <div class="logo-item">JavaScript</div>
+            <div class="logo-item">Figma CSS</div>
+            <div class="logo-item">Python</div>
+            <div class="logo-item">React Engine</div>
+            <div class="logo-item">MySQL DB</div>
+            <div class="logo-item">Node.js</div>
+            <div class="logo-item">CSS Grid</div>
+          </div>
+        </div>
+      </section>
+
+    </div>
+
+    <!-- 2. SERVICES TAB -->
+    <div id="services-tab" class="tab-content">
+      <div class="page-hero">
+        <h1>Our Services</h1>
+        <p>A full suite of custom Software Development and Creative Designing services. High-end delivery at highly
+          affordable rates.</p>
+
+        <div style="display: flex; justify-content: center; gap: 1rem; margin-top: 2.5rem; flex-wrap: wrap;">
+          <button class="btn-outline active" id="service-all-btn">All Services</button>
+          <button class="btn-outline" id="service-dev-btn">Software Development</button>
+          <button class="btn-outline" id="service-design-btn">Creative Designing</button>
+        </div>
+      </div>
+
+      <div class="page-grid" id="services-grid">
+        <!-- Service 1 -->
+        <div class="portfolio-card" data-service="software-dev">
+          <div class="portfolio-img-placeholder">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+              <path d="M16 18l6-6-6-6M8 6l-6 6 6 6M12 4l-4 16" />
+            </svg>
+          </div>
+          <div class="portfolio-info">
+            <span class="portfolio-tag">Software Development</span>
+            <h4 class="portfolio-title">Web Application Systems</h4>
+            <p class="portfolio-desc">High-performance custom web applications built on scalable PHP, Python, or Node.js
+              infrastructures, fully tested and integrated.</p>
+          </div>
+        </div>
+
+        <!-- Service 2 -->
+        <div class="portfolio-card" data-service="creative-design">
+          <div class="portfolio-img-placeholder">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+              <circle cx="12" cy="12" r="10" />
+              <path d="M12 8v8M8 12h8" />
+            </svg>
+          </div>
+          <div class="portfolio-info">
+            <span class="portfolio-tag">Creative Designing</span>
+            <h4 class="portfolio-title">Visual Identity & UI/UX</h4>
+            <p class="portfolio-desc">Stunning interface styles, high-fidelity landing pages, and interactive prototypes
+              built to maximize user conversion.</p>
+          </div>
+        </div>
+
+        <!-- Service 3 -->
+        <div class="portfolio-card" data-service="software-dev">
+          <div class="portfolio-img-placeholder">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+              <rect x="3" y="3" width="18" height="18" rx="2" />
+              <path d="M9 3v18M15 3v18" />
+            </svg>
+          </div>
+          <div class="portfolio-info">
+            <span class="portfolio-tag">Software Development</span>
+            <h4 class="portfolio-title">Database & Backend Systems</h4>
+            <p class="portfolio-desc">Engineered database schemas (MySQL, PostgreSQL) optimized for high availability,
+              zero latency, and rapid queries.</p>
+          </div>
+        </div>
+
+        <!-- Service 4 -->
+        <div class="portfolio-card" data-service="creative-design">
+          <div class="portfolio-img-placeholder">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+              <path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5" />
+            </svg>
+          </div>
+          <div class="portfolio-info">
+            <span class="portfolio-tag">Creative Designing</span>
+            <h4 class="portfolio-title">Mobile App Interfaces</h4>
+            <p class="portfolio-desc">Immersive, responsive native mobile user interfaces that keep users engaged across
+              iOS and Android ecosystems.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- 3. PORTFOLIO TAB -->
+    <div id="portfolio-tab" class="tab-content">
+      <div class="page-hero">
+        <h1>Featured Works</h1>
+        <p>Premium solutions delivered to clients globally by our distributed team.</p>
+      </div>
+
+      <div class="page-grid">
+        <!-- Work 1 -->
+        <div class="portfolio-card">
+          <div class="portfolio-img-placeholder">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+              <rect x="2" y="2" width="20" height="20" rx="4" />
+              <path d="M9 22V12h6v10" />
+            </svg>
+          </div>
+          <div class="portfolio-info">
+            <span class="portfolio-tag">Full Stack</span>
+            <h4 class="portfolio-title">Sky-Blue Digital Portal</h4>
+            <p class="portfolio-desc">A premium cloud system built with extreme glassmorphism and real-time canvas data
+              analytics for an enterprise client.</p>
+          </div>
+        </div>
+
+        <!-- Work 2 -->
+        <div class="portfolio-card">
+          <div class="portfolio-img-placeholder">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+              <path d="M12 2v20M17 5H9.5a3.5 3.5 0 000 7h5a3.5 3.5 0 010 7H6" />
+            </svg>
+          </div>
+          <div class="portfolio-info">
+            <span class="portfolio-tag">Creative UX</span>
+            <h4 class="portfolio-title">Fintech Obsidian Layout</h4>
+            <p class="portfolio-desc">Designing an aesthetic dark-mode layout focusing on user metrics, resulting in a
+              40% engagement boost.</p>
+          </div>
+        </div>
+
+        <!-- Work 3 -->
+        <div class="portfolio-card">
+          <div class="portfolio-img-placeholder">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+              <circle cx="12" cy="12" r="10" />
+              <path d="M8 12h8" />
+            </svg>
+          </div>
+          <div class="portfolio-info">
+            <span class="portfolio-tag">Mobile Engineering</span>
+            <h4 class="portfolio-title">Vesper Remote App</h4>
+            <p class="portfolio-desc">Engineering an agile task dashboard designed to keep 100% remote organizations
+              synced around the clock.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- 4. REMOTE MODEL TAB -->
+    <div id="remote-tab" class="tab-content">
+      <div class="page-hero">
+        <h1>Why We Work Remotely?</h1>
+        <p>We operate 100% remotely from Rwanda. Bringing elite local engineering and creative designing to clients
+          worldwide at highly affordable rates.</p>
+      </div>
+
+      <section class="section"
+        style="max-width: 1000px; margin: 0 auto; display: flex; flex-direction: column; gap: 3.5rem;">
+        <div>
+          <h2 style="font-size: 2.5rem; margin-bottom: 1.5rem; color: var(--accent-sky);">Remote Brilliance in Rwanda
+          </h2>
+          <p style="font-size: 1.15rem; color: var(--text-main); margin-bottom: 1rem;">
+            Operating entirely as a remote agency based in Rwanda, we leverage advanced collaboration pipelines to
+            construct world-class software development models. Working remotely allows us to eliminate overhead,
+            enabling us to deliver highly professional results at extremely affordable prices.
+          </p>
+          <p style="font-size: 1.1rem; color: var(--text-muted);">
+            Our clients receive high-fidelity visual layouts and custom-engineered backends crafted by Rwanda's top
+            remote talent, backed by modern agile development sprints.
+          </p>
+        </div>
+
+        <div style="display: grid; grid-template-columns: repeat(3, 1fr); gap: 2rem; margin-top: 2rem;">
+          <div
+            style="background-color: var(--bg-card); padding: 2.5rem; border-radius: 12px; border: 1px solid var(--glass-border);">
+            <div style="font-size: 2.5rem; color: var(--accent-sky); font-weight: 800; margin-bottom: 1rem;">24/7</div>
+            <h4 style="font-size: 1.3rem; margin-bottom: 0.75rem;">Continuous Delivery</h4>
+            <p style="font-size: 0.95rem; color: var(--text-muted);">With team members spanning timezones, we maintain
+              continuous design and deployment pipelines.</p>
+          </div>
+          <div
+            style="background-color: var(--bg-card); padding: 2.5rem; border-radius: 12px; border: 1px solid var(--glass-border);">
+            <div style="font-size: 2.5rem; color: var(--accent-sky); font-weight: 800; margin-bottom: 1rem;">Elite</div>
+            <h4 style="font-size: 1.3rem; margin-bottom: 0.75rem;">Global Expertise</h4>
+            <p style="font-size: 0.95rem; color: var(--text-muted);">We recruit only senior software developers and
+              creative experts, regardless of their city.</p>
+          </div>
+          <div
+            style="background-color: var(--bg-card); padding: 2.5rem; border-radius: 12px; border: 1px solid var(--glass-border);">
+            <div style="font-size: 2.5rem; color: var(--accent-sky); font-weight: 800; margin-bottom: 1rem;">100%</div>
+            <h4 style="font-size: 1.3rem; margin-bottom: 0.75rem;">Carbon Neutral</h4>
+            <p style="font-size: 0.95rem; color: var(--text-muted);">Operating without corporate offices drastically
+              cuts down resource drains and commuting offsets.</p>
+          </div>
+        </div>
+
+        <!-- Talent Inquiry Box -->
+        <div
+          style="background-color: var(--bg-card); border: 1px dashed var(--accent-sky); padding: 3rem; border-radius: 16px; margin-top: 4rem; text-align: center;">
+          <h3 style="font-size: 1.8rem; margin-bottom: 1rem; color: var(--accent-sky);">If You Want Employees, Contact
+            Us</h3>
+          <p style="color: var(--text-muted); max-width: 700px; margin: 0 auto 2rem auto;">Expand your local or global
+            distributed teams with our vetted remote software developers and creative design specialists. Get
+            high-caliber results with affordable operating rates.</p>
+          <a href="https://wa.me/250728042195?text=Hello%20InnoSpark%20Company%2C%20I%20want%20to%20hire%20remote%20employees%20from%20your%20agency."
+            target="_blank" class="btn-ripple">
+            Hire Our Talent
+          </a>
+        </div>
+      </section>
+    </div>
+
+  </main>
+
+  <!-- Footer Section -->
+  <footer>
+    <div class="footer-container">
+      <div class="footer-info">
+        <a href="#" class="logo" style="margin-bottom: 1rem; display: flex; align-items: center; gap: 0.8rem;">
+          <img src="logo.png" alt="InnoSpark Logo"
+            style="width: 40px; height: 40px; border-radius: 8px; border: 1px solid var(--accent-sky); object-fit: cover;">
+          <span>InnoSpark</span>
+        </a>
+        <a href="mailto:innosparkcompany@gmail.com" class="footer-email">innosparkcompany@gmail.com</a>
+      </div>
+
+      <div class="footer-nav">
+        <span class="footer-title">Agency</span>
+        <a href="#" class="footer-link tab-trigger" data-target="services-tab">Services</a>
+        <a href="#" class="footer-link tab-trigger" data-target="portfolio-tab">Portfolio</a>
+      </div>
+
+      <div class="footer-nav">
+        <span class="footer-title">Workspace</span>
+        <a href="#" class="footer-link tab-trigger" data-target="remote-tab">Remote Philosophy</a>
+        <a href="#" class="footer-link">Agile Playbook</a>
+      </div>
+
+      <div class="footer-newsletter">
+        <span class="footer-title">Discuss a new project</span>
+        <form class="newsletter-form" id="newsletterForm">
+          <input type="email" class="newsletter-input" placeholder="Your Email" required id="newsletterEmail">
+          <button type="submit" class="btn-ripple">Let's Talk</button>
+        </form>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <div>&copy; 2026 InnoSpark Company. Premium Design & Software Engineering.</div>
+      <div class="footer-bottom-links">
+        <a href="#" class="footer-link">Privacy Policy</a>
+        <a href="#" class="footer-link">Terms of Service</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Project Consultation Modal -->
+  <div class="modal-overlay" id="contactModal">
+    <div class="modal-content">
+      <button class="modal-close" id="modalClose">&times;</button>
+      <h2 class="modal-title">Consult Us</h2>
+      <p class="modal-desc">Start engineering your business digital identity with us today.</p>
+
+      <form class="modal-form" id="contactForm">
+        <div class="form-field">
+          <label for="contactName">Your Name</label>
+          <input type="text" id="contactName" class="form-input" required placeholder="Alice Johnson">
+        </div>
+        <div class="form-field">
+          <label for="contactEmail">Your Email</label>
+          <input type="email" id="contactEmail" class="form-input" required placeholder="alice@domain.com">
+        </div>
+        <div class="form-field">
+          <label for="contactMsg">Project Description / Ideas</label>
+          <textarea id="contactMsg" class="form-input" rows="4" required style="resize: none;"
+            placeholder="Explain the creative design or software engineering work you need..."></textarea>
+        </div>
+        <button type="submit" class="btn-ripple" style="margin-top: 1rem;">Submit Query</button>
+      </form>
+    </div>
+  </div>
+
+  <!-- Dynamic Toast Notification -->
+  <div class="toast-msg" id="toastMsg">
+    <svg viewBox="0 0 24 24">
+      <path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z" />
+    </svg>
+    <span id="toastMsgText">Query submitted! We will email you.</span>
+  </div>
+
+  <!-- Premium Simulated Email Client Portal Modal -->
+  <!-- Simplified Trust Confirmation Modal -->
+  <div class="mail-modal-overlay" id="mailPortalModal">
+    <div class="modal-content" style="max-width: 450px; text-align: center; padding: 3.5rem 2rem; background: var(--bg-card); border: 1px solid var(--glass-border); border-radius: 20px; position: relative; box-shadow: 0 20px 50px rgba(0, 0, 0, 0.8), 0 0 30px var(--accent-sky-glow);">
+      <button class="modal-close" id="mailWindowCloseBtn" aria-label="Close modal" style="position: absolute; top: 1rem; right: 1.2rem; background: none; border: none; color: var(--text-muted); cursor: pointer; font-size: 1.8rem;">&times;</button>
+      
+      <!-- Glowing Verification Checkmark -->
+      <div style="width: 70px; height: 70px; background: rgba(0, 212, 255, 0.08); border: 1.5px solid var(--accent-sky); border-radius: 50%; display: flex; align-items: center; justify-content: center; margin: 0 auto 2rem auto; box-shadow: 0 0 25px rgba(0, 212, 255, 0.25); animation: pulse-badge 2s infinite;">
+        <svg viewBox="0 0 24 24" width="32" height="32" fill="none" stroke="var(--accent-sky)" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+          <polyline points="20 6 9 17 4 12"></polyline>
+        </svg>
+      </div>
+
+      <h2 style="font-size: 1.85rem; margin-bottom: 1.25rem; font-family: var(--font-display); font-weight: 700; color: var(--primary-white); line-height: 1.2;" id="mailClientGreeting">Thank you for trusting us, Mireille!</h2>
+      <p style="color: var(--text-muted); font-size: 1.05rem; line-height: 1.6;" id="mailConfirmText">We have successfully received your consultation inquiry. An elite developer or creative designer from our Rwanda office will contact you directly within 2 hours.</p>
+      
+      <button class="btn-ripple" id="mailConfirmCloseBtn" style="margin-top: 2.25rem; width: 100%; border: none; padding: 0.85rem 1.5rem; font-size: 0.95rem; font-weight: 700; border-radius: 8px; cursor: pointer;">Got it, thank you</button>
+    </div>
+  </div>
+
+  <!-- Floating WhatsApp Pulse Button -->
+  <a href="https://wa.me/250728042195?text=Hello%20InnoSpark%20Company%2C%20I%20would%20like%20to%20inquire%20about%20your%20design%20and%20development%20services."
+    target="_blank" class="whatsapp-float" id="whatsappFloat" aria-label="Chat on WhatsApp">
+    <svg viewBox="0 0 24 24">
+      <path
+        d="M.057 24l1.687-6.163c-1.041-1.804-1.588-3.849-1.587-5.946C.06 5.348 5.397.01 12.008.01c3.202.001 6.212 1.246 8.477 3.513 2.266 2.268 3.507 5.28 3.505 8.484-.004 6.657-5.34 11.997-11.953 11.997-2.005-.001-3.973-.502-5.724-1.457L0 24zm6.59-4.846c1.6.95 3.188 1.449 4.825 1.451 5.436 0 9.86-4.37 9.864-9.799.002-2.63-1.023-5.101-2.885-6.97C16.388 1.968 13.916 1.94 11.29 1.94c-5.441 0-9.867 4.371-9.871 9.799-.001 1.776.476 3.42 1.39 4.908L1.696 21.65l5.074-1.32c-.085-.145-.143-.223-.123-.176z" />
+    </svg>
+  </a>
+
+  <script src="app.js"></script>
+</body>
+
+</html>
